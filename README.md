@@ -1,16 +1,96 @@
-# React + Vite
+# 🌐 Nidhi Gupta Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 **Live Portfolio:**
+https://my-portfolio-lilac-five-68.vercel.app
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Personal portfolio website showcasing my skills, projects, backend development expertise and AI-focused work.
 
-## React Compiler
+Built to highlight my experience in:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Backend Development
+* Java & Spring Boot
+* Generative AI
+* Agentic AI
+* Machine Learning
+* Full Stack Development
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+* React.js
+* Vite
+* Tailwind CSS
+* Framer Motion
+* JavaScript
+
+---
+
+## Featured Projects
+
+### 🚀 TaskSphere
+
+Team collaboration and task management platform featuring authentication, role-based access control, project tracking and workflow management.
+
+**Live Demo:**
+https://tasksphere-two.vercel.app
+
+**GitHub:**
+https://github.com/itzelfnidhi-2004/Tasksphere
+
+---
+
+### 📊 Wallet Risk Scoring System
+
+Machine learning project that analyzes DeFi wallet transaction behavior and generates wallet credit scores using engineered features and behavioral analytics.
+
+**GitHub:**
+https://github.com/itzelfnidhi-2004/wallet-risk-scoring
+
+---
+
+### 🤖 Automated Book Publication Workflow
+
+Agentic AI system designed to automate content generation, review workflows, formatting pipelines and publication processes using autonomous AI agents.
+
+---
+
+### 📚 Smart Research Summarizer
+
+AI-powered research assistant that summarizes papers, extracts key insights and generates concise reports from technical documents.
+
+---
+
+## Contact
+
+📧 Email: [nidhi.gupta.ai26@gmail.com](mailto:nidhi.gupta.ai26@gmail.com)
+
+💼 LinkedIn:
+https://www.linkedin.com/in/nidhi-gupta111
+
+💻 GitHub:
+https://github.com/itzelfnidhi-2004
+
+🌐 Portfolio:
+https://my-portfolio-lilac-five-68.vercel.app
+
+---
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+---
+
+© 2026 Nidhi Gupta. All Rights Reserved.
