@@ -1,0 +1,56 @@
+
+@import "tailwindcss";
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+  width:100%;
+  min-height:100%;
+  overflow-x:hidden;
+  background:#050816;
+  color:white;
+  font-family:Inter,sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  position:relative;
+}
+
+/* Background Glow */
+
+body::before{
+  content:"";
+  position:fixed;
+  width:500px;
+  height:500px;
+  background:#7c3aed;
+  filter:blur(180px);
+  opacity:.15;
+  top:-100px;
+  left:-100px;
+  z-index:-1;
+}
+
+body::after{
+  content:"";
+  position:fixed;
+  width:500px;
+  height:500px;
+  background:#2563eb;
+  filter:blur(180px);
+  opacity:.15;
+  bottom:-100px;
+  right:-100px;
+  z-index:-1;
+}
+
